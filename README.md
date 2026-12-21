@@ -29,7 +29,7 @@ projeto-ransomware-keylogger/
 │   ├── senhas.txt
 │   └── dados_confidenciais
 └── images/
-    └── resultado-terminal.png
+    └── resultado-terminal.jpeg
 ```
 
 ## 🚀 Como Funciona
@@ -79,7 +79,7 @@ A simulação mostra como um ransomware age na prática, mas também evidencia m
 
 ## 📸 Evidência de Execução
 
-![Resultado no terminal](./images/resultado-terminal.png)
+![Resultado no terminal](./images/resultado-terminal.jpeg)
 
 *Execução dos scripts `ransomware.py` e `descriptografar.py` no terminal, mostrando a criptografia e a restauração dos arquivos.*
 
