@@ -19,7 +19,7 @@ O projeto demonstra na prática:
 ## 📂 Estrutura do Projeto
 
 ```text
-projeto-ransomware-keylogger/
+projeto-ransomware/
 │
 ├── ransomware.py
 ├── descriptografar.py
